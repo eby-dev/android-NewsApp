@@ -1,4 +1,4 @@
-package com.ahmadabuhasan.newsapp.presentation.sources
+package com.ahmadabuhasan.newsapp.presentation
 
 import android.view.LayoutInflater
 import android.view.ViewGroup

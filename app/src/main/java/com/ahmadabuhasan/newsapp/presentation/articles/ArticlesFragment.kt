@@ -2,9 +2,7 @@ package com.ahmadabuhasan.newsapp.presentation.articles
 
 import android.os.Bundle
 import androidx.fragment.app.Fragment
-import android.view.LayoutInflater
 import android.view.View
-import android.view.ViewGroup
 import androidx.core.os.bundleOf
 import androidx.core.view.isVisible
 import androidx.core.widget.doAfterTextChanged
@@ -20,10 +18,8 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import com.ahmadabuhasan.newsapp.R
 import com.ahmadabuhasan.newsapp.data.remote.dto.ArticlesList
 import com.ahmadabuhasan.newsapp.databinding.FragmentArticlesBinding
-import com.ahmadabuhasan.newsapp.databinding.FragmentCategoryBinding
-import com.ahmadabuhasan.newsapp.presentation.sources.NewsPagingLoadStateAdapter
+import com.ahmadabuhasan.newsapp.presentation.NewsPagingLoadStateAdapter
 import dagger.hilt.android.AndroidEntryPoint
-import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
 

@@ -18,6 +18,7 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import com.ahmadabuhasan.newsapp.R
 import com.ahmadabuhasan.newsapp.data.remote.dto.SourcesListResponse
 import com.ahmadabuhasan.newsapp.databinding.FragmentSourcesBinding
+import com.ahmadabuhasan.newsapp.presentation.NewsPagingLoadStateAdapter
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
