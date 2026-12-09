@@ -1,3 +1,39 @@
 <resources>
     <string name="app_name">News</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="category_fragment">Category</string>
+    <string name="sources_fragment">Sources</string>
+    <string name="articles_fragment">Article</string>
+    <string name="webview_fragment">Webview</string>
+    <string name="news_sources">News Sources</string>
+    <string name="search_sources">Search sources…</string>
+    <string name="search_articles">Search articles…</string>
+    <string name="news_empty_message">No news available</string>
+    <string name="articles_empty_message">No articles available</string>
+
+    <string-array name="list_titles">
+        <item>Business</item>
+        <item>Entertainment</item>
+        <item>General</item>
+        <item>Health</item>
+        <item>Science</item>
+        <item>Sports</item>
+        <item>Technology</item>
+    </string-array>
+
+    <string-array name="list_values">
+        <item>business</item>
+        <item>entertainment</item>
+        <item>general</item>
+        <item>health</item>
+        <item>science</item>
+        <item>sports</item>
+        <item>technology</item>
+    </string-array>
+
+    <string name="action_retry">Retry</string>
+    <string name="action_navigate_up">Navigate up</string>
+    <string name="article_image">Article image</string>
 </resources>
